@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-apache-hdfs
-  version: "4.15.0"
+  version: "4.16.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_apache_hdfs-${{ version }}.tar.gz
-  sha256: a70fd48756790066eeda6cadefc5a19ff80b0d3c855c4593bbbc333c150093d5
+  sha256: c8133a114c4b26a5c8d78430fecbbc4ca8ad88d43a3f26290f75c8e74a4de71d
 
 build:
   noarch: python
